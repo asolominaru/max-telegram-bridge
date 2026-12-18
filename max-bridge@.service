@@ -1,0 +1,15 @@
+[Unit]
+Description=MAX to Telegram (%i)
+After=network-online.target
+
+[Service]
+WorkingDirectory=%h/max-telegram-bridge
+ExecStart=%h/max-telegram-bridge/.venv/bin/python -u manage.py run %i
+Restart=on-failure
+RestartSec=45
+NoNewPrivileges=yes
+UMask=0077
+LimitCORE=0
+
+[Install]
+WantedBy=default.target

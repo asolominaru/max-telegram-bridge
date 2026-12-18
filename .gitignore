@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/requirements.lock
+!/bridge.py
+!/routing.py
+!/transport_max.py
+!/pinned.py
+!/bind_pins.py
+!/manage.py
+!/install.sh
+!/test_bridge.py
+!/test_flow.py
+!/test_setup.py
+!/max-bridge@.service
